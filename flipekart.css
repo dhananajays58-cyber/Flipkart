@@ -1,0 +1,285 @@
+.navbar {
+      display: flex;
+      justify-content: space-between;
+      background-color:#f9e9de;
+      padding: 20px;
+      height: 70px;
+      font-family: poppins, sans-serif;
+      overflow: hidden;
+      
+    }
+     .navbar:hover{
+      border: 3px solid black;
+     }
+    .logo h1 {
+      color: white;
+      font-size: 20px;
+      display: flex;
+      justify-items: center;
+      align-items: center;
+      gap: 10px;
+      margin-right: 20px;
+      height: 40px;
+      width: 48px;
+    }
+    .h1 {
+      display: inline-flex;
+      align-items: center;
+      height: 43px;
+      width: 500px;
+      border: 1px solid black;
+      border-radius: 20px;
+      padding: 0 10px;
+      gap: 10px;
+      margin: 20px;
+      box-sizing: border-box;
+      background-color: white;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .h1 button {
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 16px;
+      color: gray;
+    }
+    .h1 input {
+      border: none;
+      outline: none;
+      font-size: 16px;
+      flex: 1;
+    }
+    .nav-right {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .list-container {
+      display: flex;
+      list-style: none;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+      margin: 0;
+    }
+    .list-container li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: rgb(30, 15, 15);
+      cursor: pointer;
+    }
+    .list-container li a {
+      text-decoration: none;
+      color: rgb(21, 14, 14);
+      font-size: 25px;
+    }
+    .list-container li i {
+      font-size: 25px;
+    }
+    .image1 {
+      display: flex;
+      flex-direction: row;
+      padding: 10px;
+      background-color: white;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      gap: 70px;
+      overflow: hidden;
+    }
+    .hero-img {
+      margin-top: 10px;
+      width: 100%;
+      height: 100%;
+    }
+    .hero-img img {
+      object-fit: cover;
+      object-position: center;
+      width: 100%;
+      height: 100%;
+    }
+    .phoneimage {
+      display: flex;
+      gap: 20px;
+      margin-top: 20px;
+      justify-content: center;
+      background-color: white;
+      padding: 10px;
+      overflow: hidden;
+      object-fit: cover;
+    }
+    .phoneimage div {
+      display: inline-block;
+      text-align: center;
+      width: 250px;
+      padding: 10px;
+      height: 300px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      background-color: white;
+    }
+    .phoneimage div div {
+      margin-top: 10px;
+      font-size: 16px;
+      color: black;
+      display: flex;
+      justify-content: center;
+    }
+    .phoneimage div img {
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .lolo2 {
+      display: flex;
+      gap: 20px;
+      margin-top: 20px;
+      justify-content: center;
+      background-color: white;
+      padding: 10px;
+      overflow: hidden;
+      object-fit: cover;
+    }
+    .lolo2 div img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .phoneimage2 div {
+      display: inline-block;
+      text-align: center;
+      width: 170px;
+      margin: 10px;
+      padding: 10px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      background-color: white;
+    }
+    .phoneimage2 div div {
+      width: 100px;
+      margin-top: 10px;
+      font-size: 16px;
+      color: black;
+    }
+    .phoneimage2 div img {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+      object-position: center;
+    }
+    .logo3 {
+      display: flex;
+      margin-top: 20px;
+      justify-content: center;
+      background-color: white;
+      padding: 10px;
+      overflow: hidden;
+      object-fit: cover;
+    }
+    .logo3 div img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .homeitems {
+      display: flex;
+      flex-direction: column;
+      background-color: white;
+      padding: 10px;
+      gap: 30px;
+    }
+
+    .homeitem {
+      padding: 10px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      background-color: white;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+    .box {
+      text-align: center;
+      padding: 10px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      background-color: white;
+      height: 250px;
+    }
+    .img-box {
+      height: 200px;
+    }
+    .img-box img {
+      height: 150px;
+      width: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+    
+    
+    .logo4 {
+      display: flex;
+      margin-top: 20px;
+      justify-content: center;
+      background-color: white;
+      padding: 10px;
+      overflow: hidden;
+      object-fit: cover;
+      border-radius: 10px;
+      gap: 10px;
+    }
+    .logo4 div img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      
+    }
+    .footer{
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+       background-color: #212121;
+        height:400px;
+        gap: 40px;
+    }
+    .footer-div-start{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        height: 250px;
+        
+        gap: 20px;
+    
+    }
+.footer-div-end{
+         display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 80px;
+        gap: 100px;
+        
+}
+    .footer-boxes{
+        width: 250px;
+        height: 100%;
+        text-align: center;
+        gap: 10px;
+        display: inline;
+        flex-wrap: wrap;
+       
+        justify-content: center;
+    }
+   .footer-boxes p{
+      display: inline;
+    }
+    .box-heading{
+      font-size: 25px;
+      color: aliceblue;
+    }
